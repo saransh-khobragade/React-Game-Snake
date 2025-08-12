@@ -1,0 +1,77 @@
+:root {
+  --cell-size: 22px;
+}
+
+#root {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem 1rem 3rem;
+  text-align: center;
+}
+
+.game h1 {
+  margin: 0 0 0.75rem;
+}
+
+.panel {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.status {
+  font-weight: 600;
+}
+
+.board-snake {
+  display: grid;
+  gap: 2px;
+  background: #131313;
+  padding: 6px;
+  border-radius: 10px;
+  margin: 0 auto 12px;
+  box-shadow: inset 0 0 0 1px #2a2a2a;
+}
+
+.cell {
+  width: var(--cell-size);
+  height: var(--cell-size);
+  background: #0c0c0c;
+  border-radius: 4px;
+}
+
+.cell.snake {
+  background: linear-gradient(180deg, #1db954 0%, #148f3f 100%);
+}
+
+.cell.snake.head {
+  background: linear-gradient(180deg, #2ee86c 0%, #1db954 100%);
+  box-shadow: 0 0 6px rgba(46, 232, 108, 0.4);
+}
+
+.cell.food {
+  background: radial-gradient(circle at 50% 50%, #ff4d4d 0%, #b31217 70%);
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.btn {
+  padding: 8px 14px;
+}
+
+.btn.secondary {
+  background: transparent;
+  border: 1px solid #444;
+}
+
+.hint {
+  margin-top: 10px;
+  color: #888;
+  font-size: 0.9rem;
+}
